@@ -59,10 +59,10 @@
     "cursor:audit:stream": "node ./scripts/cursor-audit-local.mjs --stream"
   },
   "devDependencies": {
-    "@cursor/sdk": "^1.4.2",
-    "eslint": "^10.15.0",
-    "globals": "^17.14.0",
-    "prettier": "^3.10.1",
+    "@cursor/sdk": "^1.5.4",
+    "eslint": "^10.16.0",
+    "globals": "^17.15.0",
+    "prettier": "^3.10.2",
     "typescript": "^5.9.3"
   },
   "engines": {
